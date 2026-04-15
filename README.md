@@ -1,3 +1,6 @@
+# 🌱 Plants Planet
+
+🔗 Live Demo: https://yaaaditya.github.io/plants-planet
 # 🌿 Plants & Geometry — React Educational Website
 
 A fully separated, production-structured React SPA covering geometric shapes,
